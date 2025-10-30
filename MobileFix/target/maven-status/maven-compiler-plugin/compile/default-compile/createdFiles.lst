@@ -1,0 +1,10 @@
+com/crudzaso/MobileFix/enums/Role.class
+com/crudzaso/MobileFix/repository/UserRepository.class
+com/crudzaso/MobileFix/MobileFixApplication.class
+com/crudzaso/MobileFix/entity/RepairOrder.class
+com/crudzaso/MobileFix/enums/OrderStatus.class
+com/crudzaso/MobileFix/config/JpaAuditingConfig.class
+com/crudzaso/MobileFix/repository/DeviceRepository.class
+com/crudzaso/MobileFix/entity/User.class
+com/crudzaso/MobileFix/repository/RepairOrderRepository.class
+com/crudzaso/MobileFix/entity/Device.class

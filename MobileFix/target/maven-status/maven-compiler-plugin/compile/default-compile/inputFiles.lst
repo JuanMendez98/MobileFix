@@ -1,0 +1,10 @@
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/MobileFixApplication.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/config/JpaAuditingConfig.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/entity/Device.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/entity/RepairOrder.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/entity/User.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/enums/OrderStatus.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/enums/Role.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/repository/DeviceRepository.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/repository/RepairOrderRepository.java
+/home/javaspringboot/Imágenes/Week2-MobileFix/MobileFix/src/main/java/com/crudzaso/MobileFix/repository/UserRepository.java

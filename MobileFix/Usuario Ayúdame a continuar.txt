@@ -1,0 +1,26 @@
+Usuario: "Ayúdame a continuar. Lee @ROADMAP.md"
+
+mvn clean install
+mvn clean compile
+mvn spring-boot:run
+
+
+ mvn spring-boot:run -Dspring-boot.run.profiles=dev
+ 
+ 
+ Continuamos con MobileFix.
+
+  FASE 0 completada 100% ✅
+
+  El error 403 es NORMAL (se arregla en FASE 2 con
+  SecurityConfig.java)
+
+  Próximo: FASE 1 (Implementar Entidades)
+  - User.java, Device.java, RepairOrder.java
+  - Repositories (extender JpaRepository)
+  - data.sql con datos de prueba
+  - JpaAuditingConfig
+
+  Lee @ESTADO_SESION.md en @MobileFix/
+
+  Continuamos con FASE 1.
